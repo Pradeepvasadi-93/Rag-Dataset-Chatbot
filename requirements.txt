@@ -1,0 +1,15 @@
+fastapi
+python-dotenv
+requests
+logfire
+
+pypdf
+python-docx
+beautifulsoup4
+sentence-transformers
+lxml
+pdfplumber
+
+chromadb
+
+pytest
