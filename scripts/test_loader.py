@@ -1,36 +1,12 @@
-import logfire
-from app.ingestion.loaders.pdf import parse_pdf
-from app.ingestion.loaders.web_scraper import load_url
+from app.ingestion.loaders.json import parse_json
+from app.ingestion.processor import normalize_faq_json
 
-logfire.configure(
-    service_name="rag-chatbot",
-    send_to_logfire=False
-)
+data = parse_json("data/raw/mvgr_faq.json")
 
-def test_pdf():
+faqs = normalize_faq_json(data)
 
-    documents = parse_pdf(
-        "data/raw/fees_structure_2026_admission_ug_pg.pdf"
-    )
+print("Unique FAQs:", len(faqs))
 
-    print("\nPDF DOCUMENTS")
-
-    print(documents)
-
-
-
-def test_url():
-
-    documents = load_url(
-        "https://www.collegeforme.in/colleges/indian-institute-of-technology-madras"
-    )
-
-    print("\nWEB DOCUMENTS")
-
-    print(documents)
-
-
-if __name__ == "__main__":
-
-    test_pdf()
-    test_url()
+for faq in faqs[:3]:
+    print(faq["metadata"]["faq_id"])
+    print(faq["question"])

@@ -1,0 +1,1546 @@
+{
+  "filename": "mvgr_college_faq_dataset.json",
+  "source_type": "general",
+  "chunks": [
+    {
+      "text": "Question: What is the full name of MVGR College?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: MVGR stands for Maharaj Vijayaram Gajapathi Raj College of Engineering. The institution is commonly referred to as MVGR College of Engineering (Autonomous).",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_001",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Where is MVGR College of Engineering located?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: MVGR is located at Vijayaram Nagar Campus, Chintalavalasa, Vizianagaram, Andhra Pradesh – 535005.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_002",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is MVGR College of Engineering autonomous?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college identifies itself as an autonomous institution.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_003",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: When was MVGR College of Engineering established?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college website and institutional material state that MVGR has been serving students since 1997.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_004",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is MVGR approved by AICTE?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college states that it is approved by the All India Council for Technical Education (AICTE), New Delhi.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_005",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Which university is MVGR affiliated to?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college website states that MVGR is permanently affiliated to Jawaharlal Nehru Technological University Gurajada, Vizianagaram (JNTUGV).",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_006",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is MVGR recognized under the UGC Act?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college states that it is listed under Sections 2(f) and 12(B) of the UGC Act.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_007",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How large is the MVGR campus?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college's About page describes a campus spread over approximately 60 acres.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_008",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How many laboratories does MVGR have?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college's About page lists 83 laboratories.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_009",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the built-up area of MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The About page reports approximately 700,000 square feet of built-up area.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_010",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a library?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college lists a library as part of its campus infrastructure. Its About page reports a library area of approximately 12,000 square feet.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_011",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the college code of MVGR for AP EAPCET?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college website lists the EAPCET college code as MVRG.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_012",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the vision of MVGR College of Engineering?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: MVGR's stated vision is to create a learning environment that develops critical thinking, practical application and engineering competence to address industry and societal challenges.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_013",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR focus on sustainability?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college describes sustainability initiatives including water harvesting, solar systems and medicinal plantations.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_014",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What B.Tech branches are offered at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college's 2026 admissions page lists B.Tech programmes in: CSE, CSE – Artificial Intelligence and Machine Learning, CSE – Data Science, CSE – Internet of Things and Cyber Security including Blockchain Technology, Computer Science and Information Technology (CSIT), Information Technology (IT), Electronics and Communication Engineering (ECE), Electrical and Electronics Engineering (EEE), Mechanical Engineering, Chemical Engineering, Civil Engineering. Check the admissions page for the current sanctioned intake and any programme naming updates.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_015",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer CSE?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. Computer Science and Engineering (CSE) is listed among the B.Tech programmes offered by MVGR.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_016",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer Artificial Intelligence and Machine Learning?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college lists CSE with Artificial Intelligence and Machine Learning (AI & ML) as a B.Tech programme.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_017",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer Data Science?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. CSE – Data Science is listed among the B.Tech programmes.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_018",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer Cyber Security?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college lists a CSE programme in Internet of Things and Cyber Security, including Blockchain Technology.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_019",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer Information Technology?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. Information Technology (IT) is listed among the B.Tech programmes. The admissions page also lists a combined CSE & IT intake entry; confirm the exact current programme title with admissions.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_020",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer ECE?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. Electronics and Communication Engineering (ECE) is listed as a B.Tech programme.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_021",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer EEE?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. Electrical and Electronics Engineering (EEE) is listed as a B.Tech programme.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_022",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer Mechanical Engineering?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. Mechanical Engineering is listed as a B.Tech programme.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_023",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer Civil Engineering?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. Civil Engineering is listed as a B.Tech programme.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_024",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer Chemical Engineering?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. Chemical Engineering is listed as a B.Tech programme.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_025",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer postgraduate courses?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The admissions page lists M.Tech in Structural Engineering and an MBA programme.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_026",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Which M.Tech specialization is available at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The admissions page lists M.Tech in Structural Engineering.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_027",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer an MBA?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. MBA is listed as a postgraduate programme.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_028",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the sanctioned intake for CSE at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The 2026 admissions page lists an intake of 300 for CSE. Intake can change by academic year, so verify the current page before relying on it.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_029",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the sanctioned intake for CSE AI and ML at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The 2026 admissions page lists an intake of 240 for CSE AI & ML.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_030",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the sanctioned intake for ECE at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The 2026 admissions page lists an intake of 180 for ECE.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_031",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the sanctioned intake for Mechanical Engineering at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The 2026 admissions page lists an intake of 120 for Mechanical Engineering.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_032",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the sanctioned intake for EEE at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The 2026 admissions page lists an intake of 60 for EEE.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_033",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the sanctioned intake for Civil Engineering at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The 2026 admissions page lists an intake of 60 for Civil Engineering.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_034",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the sanctioned intake for Chemical Engineering at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The 2026 admissions page lists an intake of 60 for Chemical Engineering.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_035",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the sanctioned intake for M.Tech Structural Engineering?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The 2026 admissions page lists an intake of 18 for M.Tech Structural Engineering.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_036",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the sanctioned intake for MBA at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The 2026 admissions page lists an intake of 60 for MBA.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_037",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can I get admission into B.Tech at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: For the convenor quota, the college states that regular B.Tech admission is based on a rank in AP EAPCET or another state-level entrance test conducted by the Government of Andhra Pradesh. Follow the current counselling notification for the applicable process.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_038",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Which entrance exam is accepted for regular B.Tech admission?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college lists AP EAPCET or the applicable Andhra Pradesh state-level entrance test for regular B.Tech convenor-quota admission.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_039",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can diploma students join B.Tech at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college lists ECET rank or the applicable state-level entrance test for B.Tech lateral-entry admission, which is direct admission to the second year.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_040",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Which entrance exam is required for B.Tech lateral entry?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college lists AP ECET or the applicable state-level entrance test for lateral-entry admission.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_041",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the admission quota split at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The admissions page states that 70% of seats are under the Convenor quota and 30% under the Management quota for B.Tech, M.Tech and MBA admissions, as per state-government guidelines.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_042",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have management quota seats?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college states that 30% of seats are under the Management quota, subject to applicable government guidelines and admission rules.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_043",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have convenor quota seats?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college states that 70% of seats are under the Convenor quota, subject to applicable government guidelines.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_044",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What are the college admission office visiting hours?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The admissions page says students seeking admission may visit the institution between 10:00 AM and 4:00 PM. Confirm holiday and working-day availability before visiting.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_045",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the MVGR admission office phone number?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The admissions page lists 08922-241749 as the office contact number.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_046",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What are the MVGR admission helpline numbers?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The admissions page lists 9704950954 and 9441663201 as mobile helpline numbers. The homepage may display additional or updated contacts, so verify before calling.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_047",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the MVGR admission email address?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The admissions page lists helpdesk@mvgrce.edu.in for admission enquiries.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_048",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Can I apply to MVGR without AP EAPCET?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The published convenor-quota route specifies AP EAPCET or the applicable state-level entrance test. Other routes, including management quota, must be confirmed directly with the admissions office.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_049",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What documents are required for MVGR admission?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The exact document checklist depends on the programme, quota and counselling year. Contact the admissions office or consult the current counselling notification for the official list.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_050",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: When do admissions open at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college website advertises admissions for 2026–27. Exact opening and closing dates depend on the programme and state counselling schedule.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_051",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How do I check the latest seat intake at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Use the official Join MVGR admissions page, which publishes the sanctioned intake by programme for the relevant admission year.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_052",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the B.Tech tuition fee at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The fee page lists ₹76,900 as the B.Tech tuition fee for 2025–26 for students admitted under the counsellor quota, as notified by AFRC. Confirm the fee for the student's admission year and quota.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_053",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the lateral-entry B.Tech tuition fee at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The fee page lists ₹76,900 for II B.Tech lateral-entry tuition for 2025–26. Confirm the current year's fee with the college.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_054",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the M.Tech tuition fee at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The fee page lists ₹65,000 for M.Tech for 2025–26. Confirm the fee for the current admission year.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_055",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the MBA tuition fee at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The fee page lists ₹60,000 for MBA for 2025–26. Confirm the fee for the current admission year.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_056",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does the published tuition fee include hostel and transport?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The published fee page identifies tuition fees. It does not establish that hostel, transport, examination, mess or other charges are included. Confirm the complete payable amount with the college.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_057",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the management quota fee for B.Tech at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The public fee page located for this dataset gives the 2025–26 counsellor-quota tuition fee, not a complete management-quota fee schedule. Contact admissions for the applicable management-quota amount.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_058",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Are scholarships available at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Scholarship eligibility and disbursement depend on government schemes, student category and current rules. The sources collected here do not provide a complete current scholarship schedule; contact the college scholarship or accounts office.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_059",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Can I pay the college fee in instalments?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The sources collected do not confirm the current instalment policy. Contact the accounts office before making payment arrangements.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_060",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Are examination fees separate from tuition fees?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The public tuition-fee page does not specify every additional charge. Check the current academic fee circular or ask the accounts/examination section.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_061",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR provide hostel facilities?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. MVGR lists separate residential facilities for boys and girls.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_062",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a girls' hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college lists the Maharani Vidyavathi Devi Hostel for girls.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_063",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a boys' hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college lists the Maharaja Ananda Gajapathi Hostel for boys, also described as Abhinava Andhrabhoja.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_064",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the girls' hostel fee at MVGR for 2026–27?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The hostel page lists ₹1,08,000 for a non-AC room and ₹1,55,000 for an AC room for AY 2026–27. The AC amount includes a ₹25,000 power deposit; confirm refundability and the latest payment terms with the hostel office.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_065",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the boys' hostel fee at MVGR for 2026–27?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The hostel page lists ₹1,08,000 for a non-AC room and ₹1,50,000 for an AC room for AY 2026–27. The AC amount includes a ₹25,000 power deposit; confirm refundability and the latest payment terms with the hostel office.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_066",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Are AC rooms available in MVGR hostels?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college lists AC room options in both boys' and girls' hostels, subject to availability and the published hostel terms.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_067",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Are non-AC rooms available in MVGR hostels?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. Both boys' and girls' hostels list non-AC room options.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_068",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What facilities are available in the girls' hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college lists double-occupancy rooms, individual cot/chair/table/cupboard, RO drinking water, dining halls, kitchen, recreation centre, digital library with internet, gym, power backup, medical support, hot water and 24-hour security.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_069",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What facilities are available in the boys' hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college lists furnished rooms, RO drinking water, dining hall, kitchen, recreation centre, digital library with internet, gym access, power backup, hot water and 24-hour security.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_070",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is Wi-Fi or internet available in the hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The girls' hostel page lists a digital library with 250 Mbps internet. The boys' hostel page mentions LAN and Wi-Fi subject to availability, and a digital library. Actual coverage and access rules should be checked with the warden.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_071",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is food provided in the MVGR hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The hostel information describes dining and mess facilities, with meals prepared using vegetables that are partly grown in-house. Confirm the current mess schedule and charges with the hostel office.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_072",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is there a gym in the MVGR hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The girls' hostel page lists a separate gym facility within the hostel campus. The boys' hostel page mentions gym access in the college campus.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_073",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is medical support available in the hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college lists medical service support and describes a campus medical facility with a qualified medical officer and first-aid arrangements.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_074",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is there 24-hour security in MVGR hostels?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The hostel page lists 24-hour security for the residential facilities.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_075",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Can parents stay overnight at the hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The hostel page says rooms are available for visiting parents or guardians for overnight stays, with extra charges applicable. Confirm booking and availability with the warden.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_076",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is laundry available in the hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The hostel page mentions external laundry service on a payment basis.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_077",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What should students bring when joining the MVGR hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The hostel page asks students to bring a bed, pillow, bedsheets, bucket, mug and water bottle. It also specifies bed dimensions for the different hostel room types; check the hostel page for the exact size.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_078",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Who should I contact about the MVGR girls' hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The hostel page lists the girls' hostel Chief Warden as Dr. Sujatha Lokanadham (mobile 9492019808) and the residential warden at 90140 33830. Verify contact details before use.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_079",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Who should I contact about the MVGR boys' hostel?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The hostel page lists the boys' hostel Chief Warden as Dr. G. Anjaneyulu (mobile 9491759682) and the residential warden at 9182581050. Verify contact details before use.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_080",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Can a student discontinue hostel accommodation during the year?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: MVGR has published a hostel discontinuation policy describing how partial fee liability may be calculated in certain unavoidable circumstances approved by management. Students should read the current policy and contact the warden before discontinuing.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_081",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR provide college bus transportation?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. MVGR operates college buses serving students and staff from multiple areas, including Visakhapatnam, Srikakulam and Vizianagaram region locations.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_082",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How many buses does MVGR operate?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The current transportation page states that the college operates a fleet of 28 buses. Fleet size may change, so check the transport office for the latest figure.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_083",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Which areas are covered by MVGR college buses?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The transport page lists routes serving areas including Kurmannapalem, Gajuwaka, Scindia, Purnamarket, MVP Colony, Seethammadhara, Dwarakanagar, Pendurthy, Simhachalam, Srikakulam, Amudalavalasa, Rajam, Bobbili, Saluru, Kothavalasa and Vizianagaram. Route coverage and stops may change each academic year.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_084",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Are MVGR buses available for first-year students?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The transport page says a separate bus facility is provided for first-year students. Confirm the route and seat allocation with the transport office.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_085",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Are students allowed to stand in MVGR college buses?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college transport page states that buses are filled to their exact seating capacity and standing is not allowed.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_086",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is there a public bus stop near MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college says APSRTC city and route buses stop at Aynada Junction (MVGR) on the National Highway, approximately 1 km from the institute.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_087",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can I find the latest MVGR bus routes?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Check the official transportation page or contact the transport convener. Some route tables published online are labelled for 2023–24 and should not be assumed to be current.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_088",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Who is the MVGR transport convener?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The current transportation page lists Dr. Atchuta Rao Sadhu as the college transport convener. It lists mobile number 9441159714; verify before calling.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_089",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Can I request a new bus stop or route?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The transport page says the transport convener considers requests for revised or new routes. Submit the request to the transport office; approval and feasibility are subject to the college.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_090",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How do students get an MVGR bus pass?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The transportation page says bus passes are prepared after student fee receipts are verified. Contact the transport office for the current application procedure.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_091",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a Training and Placement Cell?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. MVGR has a Training and Placement function that coordinates employability training, career guidance and campus placement activities.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_092",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Who is the Dean of Training and Placements at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page lists Dr. M. Sunil Prakash as Dean – Training & Placements. Check the official page for updated personnel and contact details.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_093",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What training do first-year students receive for placements?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page describes first-year training as focusing on aptitude and soft skills.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_094",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What placement training is provided in second year?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page describes second-year training as focusing on aptitude and coding skills.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_095",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What placement training is provided in third year?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page describes third-year training as focusing on coding skills.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_096",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What placement training is provided in fourth year?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page describes fourth-year training as focusing on career guidance and domain skills.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_097",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What are the latest placement figures published by MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page lists 764 placements, 1,073 qualified students, an average package of ₹3.52 lakh and a highest CTC of ₹20 LPA for 2025–26. These are figures published on the page and should be treated as year-specific, not a guarantee for an individual student.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_098",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the highest package reported by MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page reports a highest CTC of ₹20 LPA for 2025–26. Highest offers vary by year and do not represent the typical salary.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_099",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the average package reported by MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page reports an average package of ₹3.52 lakh for 2025–26. This is a year-specific published figure and may change as the placement report is updated.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_100",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How many students were placed in the 2025–26 placement report?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page lists 764 placements and 1,073 qualified students for 2025–26.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_101",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR provide internships?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college placement page lists internships as part of its student career-development activities and reports 2,623 internships for 2025–26. Confirm the definition and programme-wise breakdown in the official report.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_102",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Which companies recruit from MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college homepage and placement material display recruiter information and examples of companies. Recruiters and hiring activity vary by year and branch; consult the latest placement page for the current list.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_103",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Are core engineering companies visiting MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college homepage reports both IT and core-company participation in its placement updates. The exact companies and branch eligibility vary by placement season.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_104",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Are placement opportunities available for non-CSE branches?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college reports placement activity across IT and core sectors. Individual opportunities depend on company eligibility criteria, student skills and the current recruitment season.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_105",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR provide coding and aptitude training?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The placement page describes a staged training approach that includes aptitude, soft skills, coding skills, career guidance and domain skills.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_106",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Are placements guaranteed at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college publishes placement statistics and runs a Training and Placement Cell, but the sources do not promise a job to every student. Placement outcomes depend on eligibility, skills, performance and employer selection.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_107",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Where can I find the official placement policy?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: MVGR publishes a Training & Placement Process and Policy document effective from 16 June 2025 on its official website.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_108",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can I contact the MVGR placement office?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The placement page lists contacts for the Dean – Training & Placements and Training & Placement Officers. Use the official placement page for the latest email addresses and phone numbers.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_109",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a canteen?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college describes its campus canteen as Rasamayi, serving breakfast, snacks, tea, coffee and meals. A Fresh Choice outlet is also mentioned on the hostel/facilities page.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_110",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR provide medical facilities?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college describes a medical room with a qualified medical officer, an ANM and first-aid equipment. It also mentions first-aid kits in laboratories, the library, workshops and hostels.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_111",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have sports facilities?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college publishes sports events and lists activities including cricket, basketball, kabaddi, kho-kho, athletics, throw ball, tennis, volleyball, football, badminton, carroms and chess.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_112",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a gym?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college hostel page lists a gym facility for girls' hostel residents and gym access for boys' hostel students on the college campus.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_113",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a digital library?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college describes digital library facilities in its hostel information and lists a central library as part of campus infrastructure.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_114",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a bank on campus?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Institutional material and campus listings indicate a Canara Bank branch on the campus. Confirm current operating hours and access with the bank or college.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_115",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have internet access?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college lists internet facilities in some campus and hostel resources. The exact Wi-Fi coverage, speed, login process and student access policy are not specified consistently in the sources collected; confirm with the IT support team.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_116",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a student grievance redressal system?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Yes. The college's mandatory disclosure lists a grievance redressal mechanism and an online grievance portal at https://mvgrce.edugrievance.com/.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_117",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can a student report ragging at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college's mandatory disclosure lists an Anti-Ragging Committee. A student should report an incident immediately to the college authorities or the designated anti-ragging committee using the current official contacts.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_118",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have a women empowerment or internal complaints mechanism?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college's published student grievance policy lists a Women Empowerment Cell and Internal Complaints Committee (ICC). Refer to the current college policy or administration for contact details.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_119",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR organize technical clubs and training programmes?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college homepage and admissions portal describe learning initiatives and partnerships such as Cisco Networking Academy, Salesforce, ServiceNow, SAE, EduSkills and Swecha AP Learning Center. Specific activities and access depend on current schedules.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_120",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR support projects and industry training?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college describes internships, industry training, live projects, research and industry-institute collaboration as part of its educational approach.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_121",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR have an alumni network?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college website includes an Alumni section under MVGR Zone. Use the official website to access current alumni activities and contacts.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_122",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR conduct cultural and sports events?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college homepage publishes campus events and sports-meet information. Event schedules change each academic year.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_123",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Is MVGR an autonomous college for examinations?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: MVGR identifies itself as an autonomous college. For the applicable syllabus, examination regulations and award process for a particular batch, consult the current academic regulations.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_124",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Where can I find the MVGR academic regulations?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Check the official website's Downloads or Academics sections for the regulations applicable to your admission batch. The exact regulation document can differ by batch.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_125",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Where can I find the MVGR academic calendar?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The sources collected for this dataset do not provide a single confirmed current academic-calendar URL. Check the college website or contact the academic section for the current semester calendar.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_126",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the attendance requirement at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The current attendance percentage and condonation rules should be taken from the academic regulations applicable to the student's batch. They are not asserted here because a current official rule was not verified.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_127",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How do I apply for a semester examination at MVGR?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Examination application dates, fee payment and hall-ticket procedures are announced by the college examination section. Follow the latest notice applicable to your semester.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_128",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can I get a duplicate marks memo or certificate?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Contact the examination section or college office for the current application form, fee and supporting-document requirements.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_129",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can I check my semester results?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Use the official result or examination portal announced by MVGR for your batch. The correct portal and login process may change, so follow the latest college notice.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_130",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR offer honours and minors?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college admissions portal states that Honours and Minors programmes are available. Eligibility, credit requirements and registration windows should be checked in the current academic regulations.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_131",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Does MVGR encourage research?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college describes research and consultancy, industry-institute collaboration and project-based learning as institutional focus areas.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_132",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the official address of MVGR College of Engineering?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: MVGR College of Engineering (Autonomous), Vijayaram Nagar Campus, Chintalavalasa, Vizianagaram, Andhra Pradesh – 535005.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_133",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the main phone number of MVGR College?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The contact page lists 08922-241039. The website also displays 08922-241732 as a college contact number.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_134",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What is the official email address of MVGR College?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The contact page lists office@mvgrce.edu.in. For admissions, the Join MVGR page lists helpdesk@mvgrce.edu.in.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_135",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can I contact MVGR for general enquiries?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Use the official contact page, the landline 08922-241039 or the listed institutional email office@mvgrce.edu.in.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_136",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can I reach MVGR College from Visakhapatnam?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college operates buses from multiple Visakhapatnam areas. The official transport page lists routes and the transport convener's contact; check the current route schedule before travelling.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_137",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: How can I reach MVGR College by public transport?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The college says APSRTC buses stop at Aynada Junction (MVGR) on the National Highway, approximately 1 km from the campus. Confirm the best route and current service with APSRTC.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_138",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: What are the college office working hours?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: The admissions page says prospective students may visit between 10:00 AM and 4:00 PM. This should not be treated as a confirmed schedule for every administrative section or holiday.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_139",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    },
+    {
+      "text": "Question: Where can I find official MVGR notices and updates?\n\nAlternate Questions:\n\n\nKeywords: \n\nAnswer: Check the official MVGR website's homepage, news, events, downloads and relevant department pages for current notices.",
+      "metadata": {
+        "source": "mvgr_college_faq_dataset.json",
+        "faq_id": "mvgr_faq_140",
+        "category": "general",
+        "source_type": "unknown",
+        "confidence": "unknown",
+        "doc_type": "faq"
+      }
+    }
+  ]
+}

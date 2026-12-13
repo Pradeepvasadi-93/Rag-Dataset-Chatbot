@@ -11,5 +11,14 @@ lxml
 pdfplumber
 
 chromadb
+rank-bm25
+flashrank
 
 pytest
+
+langchain
+langchain-community
+langgraph
+
+langchain-google-genai 
+langchain-groq
