@@ -9,10 +9,7 @@ import streamlit as st
 # Configuration
 # -------------------------------
 
-API_URL = os.getenv(
-    "CHAT_API_URL",
-    "http://127.0.0.1:8000/chat/"
-)
+API_URL = "https://rag-dataset-chatbot.onrender.com/chat/"
 
 st.set_page_config(
     page_title="MVGR College AI Assistant",

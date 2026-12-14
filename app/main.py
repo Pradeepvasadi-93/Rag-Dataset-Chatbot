@@ -5,6 +5,7 @@ from fastapi import FastAPI
 
 from app.config import settings
 from app.api.routes.chat import router as chat_router
+from fastapi.middleware.cors import CORSMiddleware
 
 
 if settings.LOGFIRE_TOKEN:
@@ -16,6 +17,13 @@ app = FastAPI(
     description="An AI-powered college information assistant using RAG and LangGraph.",
     version="1.0.0",
 )
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 
 app.include_router(chat_router)
 
