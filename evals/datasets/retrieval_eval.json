@@ -1,0 +1,194 @@
+[
+  {
+    "query": "What is the admission process for B.Tech?",
+    "expected_faq_id": "adm_001"
+  },
+  {
+    "query": "How can I get admission into MVGR?",
+    "expected_faq_id": "adm_001"
+  },
+  {
+    "query": "What entrance exam is required for engineering admission?",
+    "expected_faq_id": "adm_002"
+  },
+  {
+    "query": "Does MVGR accept AP EAMCET ranks?",
+    "expected_faq_id": "adm_002"
+  },
+  {
+    "query": "Can I get admission through management quota?",
+    "expected_faq_id": "adm_005"
+  },
+  {
+    "query": "Is management seat available in MVGR?",
+    "expected_faq_id": "adm_005"
+  },
+  {
+    "query": "What documents are needed during admission?",
+    "expected_faq_id": "adm_008"
+  },
+  {
+    "query": "Which certificates should I submit for admission?",
+    "expected_faq_id": "adm_008"
+  },
+  {
+    "query": "What is the B.Tech tuition fee?",
+    "expected_faq_id": "fee_001"
+  },
+  {
+    "query": "How much fee should I pay for engineering?",
+    "expected_faq_id": "fee_001"
+  },
+  {
+    "query": "Are scholarships available for students?",
+    "expected_faq_id": "fee_007"
+  },
+  {
+    "query": "Can I get fee reimbursement from the government?",
+    "expected_faq_id": "fee_006"
+  },
+  {
+    "query": "Does MVGR offer hostel facilities?",
+    "expected_faq_id": "hostel_001"
+  },
+  {
+    "query": "Is hostel available for boys and girls?",
+    "expected_faq_id": "hostel_002"
+  },
+  {
+    "query": "What facilities are available in the hostel?",
+    "expected_faq_id": "hostel_004"
+  },
+  {
+    "query": "Do hostels have WiFi and mess facilities?",
+    "expected_faq_id": "hostel_004"
+  },
+  {
+    "query": "Is transportation facility available?",
+    "expected_faq_id": "transport_001"
+  },
+  {
+    "query": "Are college buses provided?",
+    "expected_faq_id": "transport_001"
+  },
+  {
+    "query": "Does the campus have a library?",
+    "expected_faq_id": "facility_001"
+  },
+  {
+    "query": "What resources are available in the library?",
+    "expected_faq_id": "facility_001"
+  },
+  {
+    "query": "Is WiFi available on campus?",
+    "expected_faq_id": "facility_003"
+  },
+  {
+    "query": "Can students access internet inside campus?",
+    "expected_faq_id": "facility_003"
+  },
+  {
+    "query": "What engineering courses are offered at MVGR?",
+    "expected_faq_id": "course_001"
+  },
+  {
+    "query": "Which B.Tech branches are available?",
+    "expected_faq_id": "course_001"
+  },
+  {
+    "query": "Does MVGR offer Computer Science Engineering?",
+    "expected_faq_id": "course_002"
+  },
+  {
+    "query": "Is CSE available in MVGR?",
+    "expected_faq_id": "course_002"
+  },
+  {
+    "query": "What specializations are offered in CSE?",
+    "expected_faq_id": "course_001"
+  },
+  {
+    "query": "Does MVGR have AI and Data Science courses?",
+    "expected_faq_id": "course_003"
+  },
+  {
+    "query": "How are placements at MVGR?",
+    "expected_faq_id": "placement_002"
+  },
+  {
+    "query": "What is the placement percentage?",
+    "expected_faq_id": "placement_002"
+  },
+  {
+    "query": "Which companies visit MVGR for placements?",
+    "expected_faq_id": "placement_006"
+  },
+  {
+    "query": "Name some recruiters coming to campus.",
+    "expected_faq_id": "placement_006"
+  },
+  {
+    "query": "What is the highest package offered?",
+    "expected_faq_id": "placement_004"
+  },
+  {
+    "query": "What salary packages do students receive?",
+    "expected_faq_id": "placement_005"
+  },
+  {
+    "query": "Does the college provide placement training?",
+    "expected_faq_id": "placement_003"
+  },
+  {
+    "query": "Are aptitude and interview training sessions conducted?",
+    "expected_faq_id": "placement_003"
+  },
+  {
+    "query": "Are internships available for students?",
+    "expected_faq_id": "placement_009"
+  },
+  {
+    "query": "Does MVGR help students get internships?",
+    "expected_faq_id": "placement_009"
+  },
+  {
+    "query": "Where is MVGR College located?",
+    "expected_faq_id": "contact_001"
+  },
+  {
+    "query": "What is the address of MVGR College?",
+    "expected_faq_id": "contact_001"
+  },
+  {
+    "query": "Is MVGR autonomous?",
+    "expected_faq_id": "academic_001"
+  },
+  {
+    "query": "What is the academic status of MVGR?",
+    "expected_faq_id": "academic_001"
+  },
+  {
+    "query": "How can I contact the admission office?",
+    "expected_faq_id": "contact_004"
+  },
+  {
+    "query": "What is the phone number for admissions?",
+    "expected_faq_id": "contact_004"
+  },
+  {
+    "query": "Is there an anti-ragging committee?",
+    "expected_faq_id": "parent_003"
+  },
+  {
+    "query": "What measures are taken against ragging?",
+    "expected_faq_id": "parent_003"
+  },
+  {
+    "query": "What student clubs are available?",
+    "expected_faq_id": "student_002"
+  },
+  {
+    "query": "Can students join technical and cultural clubs?",
+    "expected_faq_id": "student_002"
+  }
+]

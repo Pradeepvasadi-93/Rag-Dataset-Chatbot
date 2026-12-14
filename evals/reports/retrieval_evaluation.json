@@ -1,0 +1,2863 @@
+{
+    "timestamp": "2026-12-13T22:47:47",
+    "total_queries": 48,
+    "top_k": 5,
+    "summary": {
+        "vector_only": {
+            "recall_at_5": 0.7916666666666666,
+            "mrr_at_5": 0.5746527777777778,
+            "hit_rate_at_5": 0.7916666666666666
+        },
+        "bm25_only": {
+            "recall_at_5": 0.8958333333333334,
+            "mrr_at_5": 0.728125,
+            "hit_rate_at_5": 0.8958333333333334
+        },
+        "hybrid_rrf": {
+            "recall_at_5": 0.875,
+            "mrr_at_5": 0.6736111111111112,
+            "hit_rate_at_5": 0.875
+        },
+        "hybrid_flashrank": {
+            "recall_at_5": 0.875,
+            "mrr_at_5": 0.6788194444444445,
+            "hit_rate_at_5": 0.875
+        }
+    },
+    "details": [
+        {
+            "query": "What is the admission process for B.Tech?",
+            "expected_faq_id": "adm_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_011",
+                        "ADM_001",
+                        "ADM_002",
+                        "MVGR_FAQ_041",
+                        "MVGR_FAQ_040"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_001",
+                        "MVGR_FAQ_038",
+                        "MVGR_FAQ_039",
+                        "MVGR_FAQ_040"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "ADM_001",
+                        "MVGR_FAQ_038",
+                        "ADM_002",
+                        "MVGR_FAQ_040"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_038",
+                        "ADM_001",
+                        "MVGR_FAQ_039",
+                        "ADM_002"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "How can I get admission into MVGR?",
+            "expected_faq_id": "adm_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_038",
+                        "MVGR_FAQ_128",
+                        "ADM_001",
+                        "MVGR_FAQ_037"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_001",
+                        "MVGR_FAQ_038",
+                        "COMPARE_006",
+                        "ADM_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_038",
+                        "ADM_001",
+                        "MVGR_FAQ_040",
+                        "MVGR_FAQ_052"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ADM_001",
+                        "MVGR_FAQ_038",
+                        "MVGR_FAQ_052",
+                        "ADM_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What entrance exam is required for engineering admission?",
+            "expected_faq_id": "adm_002",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_039",
+                        "ADM_002",
+                        "ADM_011",
+                        "MVGR_FAQ_041"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_002",
+                        "MVGR_FAQ_041",
+                        "MVGR_FAQ_039",
+                        "ADM_008"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "ADM_002",
+                        "MVGR_FAQ_039",
+                        "MVGR_FAQ_041",
+                        "ADM_008"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ADM_002",
+                        "MVGR_FAQ_041",
+                        "MVGR_FAQ_039"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Does MVGR accept AP EAMCET ranks?",
+            "expected_faq_id": "adm_002",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_049",
+                        "MVGR_FAQ_012",
+                        "MVGR_FAQ_005"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_002",
+                        "ADM_004",
+                        "MVGR_FAQ_049",
+                        "MVGR_FAQ_012"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_049",
+                        "MVGR_FAQ_012",
+                        "ADM_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ADM_004",
+                        "MVGR_FAQ_049",
+                        "MVGR_FAQ_012"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Can I get admission through management quota?",
+            "expected_faq_id": "adm_005",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_005",
+                        "MVGR_FAQ_043",
+                        "MVGR_FAQ_038",
+                        "ADM_013"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_001",
+                        "ADM_005",
+                        "ADM_013",
+                        "MVGR_FAQ_043"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "ADM_005",
+                        "MVGR_FAQ_043",
+                        "ADM_013",
+                        "ADM_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ADM_005",
+                        "ADM_013",
+                        "ADM_001",
+                        "MVGR_FAQ_043"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Is management seat available in MVGR?",
+            "expected_faq_id": "adm_005",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_043",
+                        "ADM_005",
+                        "COURSE_012",
+                        "MVGR_FAQ_044"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_005",
+                        "COURSE_012",
+                        "ADM_013",
+                        "ADM_001",
+                        "MVGR_FAQ_085"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "ADM_005",
+                        "COURSE_012",
+                        "MVGR_FAQ_043",
+                        "MVGR_FAQ_052"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ADM_005",
+                        "MVGR_FAQ_043",
+                        "COURSE_012",
+                        "MVGR_FAQ_052"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What documents are needed during admission?",
+            "expected_faq_id": "adm_008",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_008",
+                        "FEE_017",
+                        "MVGR_FAQ_050",
+                        "EXAM_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_018",
+                        "ADM_019",
+                        "ADM_008",
+                        "ADM_020",
+                        "ADM_027"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "ADM_008",
+                        "ADM_018",
+                        "ADM_020",
+                        "ADM_019",
+                        "MVGR_FAQ_050"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ADM_008",
+                        "ADM_020",
+                        "ADM_018",
+                        "MVGR_FAQ_050"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Which certificates should I submit for admission?",
+            "expected_faq_id": "adm_008",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_008",
+                        "ADM_020",
+                        "FEE_017",
+                        "MVGR_FAQ_050"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ADM_020",
+                        "ADM_008",
+                        "EXAM_009",
+                        "FEE_017",
+                        "COMPARE_006"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "ADM_008",
+                        "ADM_020",
+                        "FEE_017",
+                        "EXAM_009",
+                        "SERVICE_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ADM_020",
+                        "ADM_008",
+                        "SERVICE_003",
+                        "EXAM_009",
+                        "FEE_017"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What is the B.Tech tuition fee?",
+            "expected_faq_id": "fee_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_053",
+                        "MVGR_FAQ_054",
+                        "ACADEMIC_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "FEE_001",
+                        "MVGR_FAQ_054",
+                        "MVGR_FAQ_053"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_054",
+                        "MVGR_FAQ_053",
+                        "FEE_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_053",
+                        "FEE_001",
+                        "MVGR_FAQ_054"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "How much fee should I pay for engineering?",
+            "expected_faq_id": "fee_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "BG_020",
+                        "MVGR_FAQ_053",
+                        "BG_017",
+                        "MVGR_FAQ_055"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_060",
+                        "FEE_009",
+                        "FEE_001",
+                        "FEE_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "FEE_001",
+                        "MVGR_FAQ_060",
+                        "COMPARE_010",
+                        "COMPARE_001",
+                        "MVGR_FAQ_055"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "FEE_001",
+                        "FEE_009",
+                        "MVGR_FAQ_055",
+                        "MVGR_FAQ_053",
+                        "MVGR_FAQ_060"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Are scholarships available for students?",
+            "expected_faq_id": "fee_007",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "FEE_006",
+                        "FEE_007",
+                        "FEE_019",
+                        "PARENT_009",
+                        "FEE_018"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "FEE_019",
+                        "FEE_007",
+                        "MVGR_FAQ_059",
+                        "FEE_020"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "FEE_019",
+                        "FEE_007",
+                        "MVGR_FAQ_059",
+                        "FEE_020"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "FEE_007",
+                        "MVGR_FAQ_059",
+                        "FEE_019",
+                        "FEE_006"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Can I get fee reimbursement from the government?",
+            "expected_faq_id": "fee_006",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "FEE_006",
+                        "FEE_008",
+                        "FEE_016",
+                        "MVGR_FAQ_060"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "FEE_006",
+                        "FEE_008",
+                        "FEE_016",
+                        "FEE_007",
+                        "ADM_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "FEE_006",
+                        "FEE_008",
+                        "FEE_016",
+                        "FEE_007",
+                        "TRANSPORT_010"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "FEE_008",
+                        "FEE_006",
+                        "FEE_016",
+                        "FEE_007",
+                        "MVGR_FAQ_060"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Does MVGR offer hostel facilities?",
+            "expected_faq_id": "hostel_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_062",
+                        "HOSTEL_001",
+                        "MVGR_FAQ_064",
+                        "MVGR_FAQ_063"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_001",
+                        "MVGR_FAQ_062",
+                        "HOSTEL_004",
+                        "HOSTEL_002"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_062",
+                        "HOSTEL_001",
+                        "HOSTEL_004",
+                        "MVGR_FAQ_072"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_001",
+                        "MVGR_FAQ_062",
+                        "HOSTEL_004",
+                        "MVGR_FAQ_110"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Is hostel available for boys and girls?",
+            "expected_faq_id": "hostel_002",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_002",
+                        "MVGR_FAQ_069",
+                        "MVGR_FAQ_070"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_002",
+                        "FEE_014",
+                        "MVGR_FAQ_067",
+                        "HOSTEL_001",
+                        "FEE_013"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_002",
+                        "HOSTEL_001",
+                        "MVGR_FAQ_062",
+                        "FEE_013"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_002",
+                        "MVGR_FAQ_071",
+                        "HOSTEL_001",
+                        "FEE_013"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What facilities are available in the hostel?",
+            "expected_faq_id": "hostel_004",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_069",
+                        "MVGR_FAQ_070",
+                        "HOSTEL_004"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_015",
+                        "HOSTEL_009",
+                        "HOSTEL_013",
+                        "HOSTEL_001",
+                        "HOSTEL_004"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.2,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_004",
+                        "MVGR_FAQ_070",
+                        "HOSTEL_013",
+                        "HOSTEL_012",
+                        "HOSTEL_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_004",
+                        "MVGR_FAQ_070",
+                        "HOSTEL_015",
+                        "MVGR_FAQ_069",
+                        "HOSTEL_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Do hostels have WiFi and mess facilities?",
+            "expected_faq_id": "hostel_004",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_071",
+                        "HOSTEL_006",
+                        "MVGR_FAQ_069"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_005",
+                        "HOSTEL_006",
+                        "MVGR_FAQ_072",
+                        "HOSTEL_004"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.25,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_006",
+                        "HOSTEL_005",
+                        "HOSTEL_004",
+                        "MVGR_FAQ_072",
+                        "MVGR_FAQ_071"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "HOSTEL_006",
+                        "HOSTEL_005",
+                        "MVGR_FAQ_072",
+                        "MVGR_FAQ_071"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Is transportation facility available?",
+            "expected_faq_id": "transport_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "TRANSPORT_001",
+                        "TRANSPORT_007",
+                        "TRANSPORT_008",
+                        "FACILITY_016",
+                        "MVGR_FAQ_082"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "TRANSPORT_004",
+                        "TRANSPORT_001",
+                        "TRANSPORT_007",
+                        "TRANSPORT_008",
+                        "MVGR_FAQ_074"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "TRANSPORT_001",
+                        "TRANSPORT_007",
+                        "TRANSPORT_008",
+                        "TRANSPORT_009",
+                        "TRANSPORT_004"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "TRANSPORT_004",
+                        "TRANSPORT_007",
+                        "TRANSPORT_001",
+                        "HOSTEL_015",
+                        "MVGR_FAQ_074"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Are college buses provided?",
+            "expected_faq_id": "transport_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "TRANSPORT_004",
+                        "TRANSPORT_007",
+                        "MVGR_FAQ_082",
+                        "TRANSPORT_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.25,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_085",
+                        "TRANSPORT_002",
+                        "MVGR_FAQ_086"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_085",
+                        "MVGR_FAQ_082",
+                        "TRANSPORT_004"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_082",
+                        "TRANSPORT_004",
+                        "MVGR_FAQ_085",
+                        "TRANSPORT_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.25,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Does the campus have a library?",
+            "expected_faq_id": "facility_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_011",
+                        "FACILITY_001",
+                        "MVGR_FAQ_114",
+                        "ACADEMIC_015"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_114",
+                        "FACILITY_001",
+                        "MVGR_FAQ_011"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_011",
+                        "MVGR_FAQ_114",
+                        "FACILITY_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_011",
+                        "MVGR_FAQ_114",
+                        "FACILITY_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What resources are available in the library?",
+            "expected_faq_id": "facility_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_015",
+                        "FACILITY_002",
+                        "ACADEMIC_010",
+                        "FACILITY_001",
+                        "MVGR_FAQ_114"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.25,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_015",
+                        "FACILITY_001",
+                        "FACILITY_002",
+                        "MVGR_FAQ_071",
+                        "MVGR_FAQ_114"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_015",
+                        "FACILITY_002",
+                        "FACILITY_001",
+                        "MVGR_FAQ_114"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_015",
+                        "FACILITY_001",
+                        "FACILITY_002",
+                        "MVGR_FAQ_070"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Is WiFi available on campus?",
+            "expected_faq_id": "facility_003",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "FACILITY_003",
+                        "MVGR_FAQ_116",
+                        "MVGR_FAQ_071"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "FACILITY_003",
+                        "HOSTEL_005",
+                        "TRANSPORT_007",
+                        "FACILITY_009",
+                        "HOSTEL_013"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "FACILITY_003",
+                        "HOSTEL_005",
+                        "TRANSPORT_007",
+                        "MVGR_FAQ_074"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "FACILITY_003",
+                        "HOSTEL_005",
+                        "MVGR_FAQ_071",
+                        "MVGR_FAQ_116"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Can students access internet inside campus?",
+            "expected_faq_id": "facility_003",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "FACILITY_003",
+                        "MVGR_FAQ_116",
+                        "MVGR_FAQ_071"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_116",
+                        "HOSTEL_005",
+                        "FACILITY_003",
+                        "MVGR_FAQ_071"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_116",
+                        "FACILITY_003",
+                        "MVGR_FAQ_071",
+                        "HOSTEL_005"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_116",
+                        "FACILITY_003",
+                        "ACADEMIC_015",
+                        "TRANSPORT_007"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What engineering courses are offered at MVGR?",
+            "expected_faq_id": "course_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "MVGR_FAQ_026",
+                        "MVGR_FAQ_015"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "COURSE_010",
+                        "COURSE_011",
+                        "ACADEMIC_017",
+                        "MVGR_FAQ_016"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "MVGR_FAQ_026",
+                        "COURSE_010",
+                        "MVGR_FAQ_015"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "COURSE_013",
+                        "MVGR_FAQ_026",
+                        "COURSE_010",
+                        "MVGR_FAQ_015"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Which B.Tech branches are available?",
+            "expected_faq_id": "course_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "MVGR_FAQ_015",
+                        "BG_017",
+                        "ADM_011"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "MVGR_FAQ_039",
+                        "MVGR_FAQ_027",
+                        "MVGR_FAQ_040"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "MVGR_FAQ_040",
+                        "MVGR_FAQ_015",
+                        "MVGR_FAQ_039",
+                        "BG_017"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "MVGR_FAQ_015",
+                        "MVGR_FAQ_039",
+                        "ACADEMIC_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Does MVGR offer Computer Science Engineering?",
+            "expected_faq_id": "course_002",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "COURSE_002",
+                        "MVGR_FAQ_016",
+                        "MVGR_FAQ_020",
+                        "COURSE_006"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "COURSE_002",
+                        "MVGR_FAQ_016",
+                        "COURSE_004",
+                        "COMPARE_009"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "COURSE_002",
+                        "MVGR_FAQ_016",
+                        "COURSE_004",
+                        "MVGR_FAQ_018"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_016",
+                        "COURSE_002",
+                        "COURSE_004",
+                        "MVGR_FAQ_015"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Is CSE available in MVGR?",
+            "expected_faq_id": "course_002",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_016",
+                        "COURSE_002",
+                        "MVGR_FAQ_020",
+                        "MVGR_FAQ_029"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "COURSE_002",
+                        "COURSE_001",
+                        "COMPARE_002",
+                        "MVGR_FAQ_016"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "COURSE_002",
+                        "MVGR_FAQ_016",
+                        "COMPARE_002",
+                        "MVGR_FAQ_029"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "COURSE_002",
+                        "MVGR_FAQ_016",
+                        "COURSE_004",
+                        "MVGR_FAQ_018"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What specializations are offered in CSE?",
+            "expected_faq_id": "course_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "COMPARE_009",
+                        "MVGR_FAQ_105",
+                        "BG_009",
+                        "MVGR_FAQ_016"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "MVGR_FAQ_016",
+                        "MVGR_FAQ_015"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_016",
+                        "COURSE_001",
+                        "COURSE_002",
+                        "COMPARE_002"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "COURSE_001",
+                        "MVGR_FAQ_016",
+                        "COURSE_002",
+                        "PLACEMENT_011"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Does MVGR have AI and Data Science courses?",
+            "expected_faq_id": "course_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "COURSE_003",
+                        "MVGR_FAQ_017",
+                        "MVGR_FAQ_018",
+                        "COURSE_004"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "COMPARE_008",
+                        "COURSE_004",
+                        "BG_004",
+                        "MVGR_FAQ_018",
+                        "COURSE_020"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "COURSE_004",
+                        "MVGR_FAQ_018",
+                        "COURSE_003",
+                        "COURSE_020"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "COURSE_004",
+                        "MVGR_FAQ_018",
+                        "COURSE_020",
+                        "COURSE_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "How are placements at MVGR?",
+            "expected_faq_id": "placement_002",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_002",
+                        "MVGR_FAQ_107",
+                        "MVGR_FAQ_098"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_002",
+                        "MVGR_FAQ_107",
+                        "MVGR_FAQ_109",
+                        "PLACEMENT_011"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_002",
+                        "MVGR_FAQ_107",
+                        "PLACEMENT_001",
+                        "MVGR_FAQ_092"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_107",
+                        "PLACEMENT_002",
+                        "PLACEMENT_012",
+                        "PLACEMENT_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What is the placement percentage?",
+            "expected_faq_id": "placement_002",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_101",
+                        "ADM_006",
+                        "MVGR_FAQ_098"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "CONTACT_005",
+                        "PLACEMENT_002",
+                        "MVGR_FAQ_109",
+                        "PLACEMENT_010"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_002",
+                        "PLACEMENT_010",
+                        "PLACEMENT_030",
+                        "PLACEMENT_027",
+                        "MVGR_FAQ_107"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_107",
+                        "ADM_006",
+                        "MVGR_FAQ_101",
+                        "PLACEMENT_027"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Which companies visit MVGR for placements?",
+            "expected_faq_id": "placement_006",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_006",
+                        "MVGR_FAQ_104",
+                        "MVGR_FAQ_103"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_017",
+                        "MVGR_FAQ_103",
+                        "PLACEMENT_011",
+                        "MVGR_FAQ_104"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_103",
+                        "MVGR_FAQ_104",
+                        "PLACEMENT_017",
+                        "PLACEMENT_006"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.25,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_017",
+                        "MVGR_FAQ_104",
+                        "PLACEMENT_006",
+                        "MVGR_FAQ_103"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Name some recruiters coming to campus.",
+            "expected_faq_id": "placement_006",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_006",
+                        "MVGR_FAQ_103",
+                        "BG_002",
+                        "PLACEMENT_002"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_006",
+                        "MVGR_FAQ_001",
+                        "MVGR_FAQ_116"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_006",
+                        "PLACEMENT_017",
+                        "MVGR_FAQ_103",
+                        "MVGR_FAQ_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_006",
+                        "PLACEMENT_002",
+                        "MVGR_FAQ_103",
+                        "PLACEMENT_017"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What is the highest package offered?",
+            "expected_faq_id": "placement_004",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_099",
+                        "PLACEMENT_004",
+                        "MVGR_FAQ_100"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_004",
+                        "MVGR_FAQ_099",
+                        "BG_016",
+                        "MVGR_FAQ_098"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_099",
+                        "PLACEMENT_004",
+                        "MVGR_FAQ_100"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_099",
+                        "PLACEMENT_004",
+                        "BG_016",
+                        "MVGR_FAQ_098"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What salary packages do students receive?",
+            "expected_faq_id": "placement_005",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "BG_016",
+                        "MVGR_FAQ_099",
+                        "MVGR_FAQ_070",
+                        "MVGR_FAQ_069"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_005",
+                        "BG_016",
+                        "MVGR_FAQ_099",
+                        "MVGR_FAQ_094"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "BG_016",
+                        "MVGR_FAQ_099",
+                        "PARENT_009",
+                        "FEE_006"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_005",
+                        "BG_016",
+                        "PLACEMENT_004",
+                        "MVGR_FAQ_099"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Does the college provide placement training?",
+            "expected_faq_id": "placement_003",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_095",
+                        "MVGR_FAQ_097",
+                        "MVGR_FAQ_096",
+                        "PLACEMENT_003",
+                        "MVGR_FAQ_094"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.25,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_001",
+                        "CONTACT_005",
+                        "MVGR_FAQ_109",
+                        "MVGR_FAQ_092"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_001",
+                        "MVGR_FAQ_095",
+                        "MVGR_FAQ_096",
+                        "MVGR_FAQ_092",
+                        "MVGR_FAQ_097"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_001",
+                        "MVGR_FAQ_094",
+                        "PLACEMENT_008",
+                        "PLACEMENT_002",
+                        "MVGR_FAQ_092"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Are aptitude and interview training sessions conducted?",
+            "expected_faq_id": "placement_003",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_007",
+                        "PLACEMENT_026",
+                        "PLACEMENT_003",
+                        "MVGR_FAQ_106"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_003",
+                        "PLACEMENT_007",
+                        "PLACEMENT_028",
+                        "MVGR_FAQ_106"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_007",
+                        "PLACEMENT_003",
+                        "PLACEMENT_028",
+                        "MVGR_FAQ_106"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_003",
+                        "MVGR_FAQ_106",
+                        "PLACEMENT_007",
+                        "MVGR_FAQ_094"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Are internships available for students?",
+            "expected_faq_id": "placement_009",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_009",
+                        "MVGR_FAQ_102",
+                        "ACADEMIC_011",
+                        "ALUMNI_005"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_009",
+                        "MVGR_FAQ_102",
+                        "ACADEMIC_011",
+                        "MVGR_FAQ_121"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_009",
+                        "MVGR_FAQ_102",
+                        "ACADEMIC_011",
+                        "ALUMNI_005"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_009",
+                        "MVGR_FAQ_102",
+                        "ACADEMIC_011",
+                        "ALUMNI_005"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Does MVGR help students get internships?",
+            "expected_faq_id": "placement_009",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_102",
+                        "PLACEMENT_009",
+                        "MVGR_FAQ_121"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_009",
+                        "MVGR_FAQ_102",
+                        "ADM_001",
+                        "ACADEMIC_011"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_102",
+                        "PLACEMENT_009",
+                        "MVGR_FAQ_121"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "PLACEMENT_009",
+                        "MVGR_FAQ_102",
+                        "PLACEMENT_001",
+                        "MVGR_FAQ_121"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Where is MVGR College located?",
+            "expected_faq_id": "contact_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_002",
+                        "MVGR_FAQ_006",
+                        "CONTACT_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_002",
+                        "CONTACT_001",
+                        "MVGR_FAQ_058"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_002",
+                        "CONTACT_001",
+                        "MVGR_FAQ_001",
+                        "MVGR_FAQ_133"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_002",
+                        "CONTACT_001",
+                        "MVGR_FAQ_133"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What is the address of MVGR College?",
+            "expected_faq_id": "contact_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_133",
+                        "MVGR_FAQ_006",
+                        "MVGR_FAQ_135"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "CONTACT_001",
+                        "CONTACT_003",
+                        "MVGR_FAQ_133",
+                        "MVGR_FAQ_135"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_133",
+                        "CONTACT_001",
+                        "MVGR_FAQ_135",
+                        "CONTACT_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_133",
+                        "CONTACT_001",
+                        "MVGR_FAQ_135",
+                        "CONTACT_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Is MVGR autonomous?",
+            "expected_faq_id": "academic_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_001",
+                        "MVGR_FAQ_003",
+                        "MVGR_FAQ_124"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_001",
+                        "MVGR_FAQ_003",
+                        "MVGR_FAQ_124"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_001",
+                        "MVGR_FAQ_003",
+                        "MVGR_FAQ_124"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_001",
+                        "MVGR_FAQ_003",
+                        "MVGR_FAQ_124"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What is the academic status of MVGR?",
+            "expected_faq_id": "academic_001",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_006",
+                        "MVGR_FAQ_026",
+                        "MVGR_FAQ_005",
+                        "MVGR_FAQ_098"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_001",
+                        "SERVICE_001",
+                        "PLACEMENT_024",
+                        "ACADEMIC_002",
+                        "MVGR_FAQ_126"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_124",
+                        "MVGR_FAQ_131",
+                        "MVGR_FAQ_006",
+                        "ACADEMIC_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.25,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "ACADEMIC_001",
+                        "MVGR_FAQ_124",
+                        "MVGR_FAQ_131",
+                        "MVGR_FAQ_006"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "How can I contact the admission office?",
+            "expected_faq_id": "contact_004",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "CONTACT_004",
+                        "ADM_029",
+                        "CONTACT_005",
+                        "MVGR_FAQ_109",
+                        "PARENT_006"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "CONTACT_004",
+                        "MVGR_FAQ_046",
+                        "PARENT_006",
+                        "TRANSPORT_009"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "CONTACT_004",
+                        "ADM_029",
+                        "PARENT_006",
+                        "MVGR_FAQ_046"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "CONTACT_004",
+                        "ADM_029",
+                        "PARENT_006",
+                        "MVGR_FAQ_046",
+                        "ADM_022"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What is the phone number for admissions?",
+            "expected_faq_id": "contact_004",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "CONTACT_004",
+                        "MVGR_FAQ_047",
+                        "MVGR_FAQ_046"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_046",
+                        "ADM_022",
+                        "MVGR_FAQ_134"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_046",
+                        "MVGR_FAQ_134",
+                        "ADM_022"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_046",
+                        "MVGR_FAQ_047",
+                        "ADM_022"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 0.0,
+                        "mrr_at_5": 0.0,
+                        "hit_rate_at_5": 0.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Is there an anti-ragging committee?",
+            "expected_faq_id": "parent_003",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "PARENT_003",
+                        "MVGR_FAQ_118",
+                        "PARENT_004",
+                        "PARENT_008"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_118",
+                        "PARENT_003",
+                        "PARENT_004",
+                        "PARENT_008"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "PARENT_003",
+                        "MVGR_FAQ_118",
+                        "PARENT_004",
+                        "PARENT_008"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "MVGR_FAQ_118",
+                        "PARENT_004",
+                        "PARENT_003",
+                        "PARENT_008"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.3333333333333333,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What measures are taken against ragging?",
+            "expected_faq_id": "parent_003",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "PARENT_004",
+                        "PARENT_003",
+                        "MVGR_FAQ_118",
+                        "MVGR_FAQ_119"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "PARENT_003",
+                        "PARENT_004",
+                        "MVGR_FAQ_118",
+                        "MVGR_FAQ_127"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "PARENT_004",
+                        "PARENT_003",
+                        "MVGR_FAQ_118",
+                        "PARENT_002"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "PARENT_003",
+                        "PARENT_004",
+                        "MVGR_FAQ_118",
+                        "FACILITY_018"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "What student clubs are available?",
+            "expected_faq_id": "student_002",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "STUDENT_002",
+                        "STUDENT_014",
+                        "STUDENT_003",
+                        "MVGR_FAQ_120"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "STUDENT_002",
+                        "STUDENT_008",
+                        "STUDENT_003",
+                        "STUDENT_014",
+                        "STUDENT_001"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "STUDENT_002",
+                        "STUDENT_014",
+                        "STUDENT_003",
+                        "STUDENT_008",
+                        "STUDENT_020"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "STUDENT_014",
+                        "STUDENT_002",
+                        "STUDENT_008",
+                        "STUDENT_003",
+                        "MVGR_FAQ_120"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "query": "Can students join technical and cultural clubs?",
+            "expected_faq_id": "student_002",
+            "provider": "sentence-transformers",
+            "strategies": {
+                "vector_only": {
+                    "retrieved_faq_ids": [
+                        "STUDENT_014",
+                        "STUDENT_002",
+                        "MVGR_FAQ_120",
+                        "STUDENT_003"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 0.5,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "bm25_only": {
+                    "retrieved_faq_ids": [
+                        "STUDENT_002",
+                        "STUDENT_003",
+                        "STUDENT_001",
+                        "STUDENT_014",
+                        "STUDENT_006"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_faq_ids": [
+                        "STUDENT_002",
+                        "STUDENT_014",
+                        "STUDENT_003",
+                        "STUDENT_017",
+                        "MVGR_FAQ_120"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                },
+                "hybrid_flashrank": {
+                    "retrieved_faq_ids": [
+                        "STUDENT_002",
+                        "STUDENT_016",
+                        "STUDENT_010",
+                        "STUDENT_017",
+                        "STUDENT_014"
+                    ],
+                    "metrics": {
+                        "recall_at_5": 1.0,
+                        "mrr_at_5": 1.0,
+                        "hit_rate_at_5": 1.0
+                    }
+                }
+            }
+        }
+    ]
+}

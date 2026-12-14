@@ -2,6 +2,7 @@ fastapi
 python-dotenv
 requests
 logfire
+streamlit
 
 pypdf
 python-docx
@@ -22,3 +23,7 @@ langgraph
 
 langchain-google-genai 
 langchain-groq
+
+nemoguardrails 
+langchain-google-vertexai
+langchain-nvidia-ai-endpoints

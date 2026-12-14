@@ -5,6 +5,9 @@ load_dotenv()
 class Settings:
     LOGFIRE_TOKEN = os.getenv('LOGFIRE_TOKEN')
     GEMINI_API_KEY=os.getenv("GEMINI_API_KEY")
+    GROQ_API_KEY=os.getenv("GROQ_API_KEY")
+    GROQ_MODEL:str="openai/gpt-oss-120b"
+    GROQ_FALLBACK_MODEL="openai/gpt-oss-20b"
     CHROMA_DB_DIR = "data"
 
     # Embedding providers

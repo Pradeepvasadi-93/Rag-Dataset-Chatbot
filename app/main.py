@@ -1,16 +1,36 @@
-import os
+
 import logfire
-
-from .config import settings
-
-logfire.configure(token=settings.LOGFIRE_TOKEN)
 
 from fastapi import FastAPI
 
-app = FastAPI()
+from app.config import settings
+from app.api.routes.chat import router as chat_router
+
+
+if settings.LOGFIRE_TOKEN:
+    logfire.configure(token=settings.LOGFIRE_TOKEN)
+
+
+app = FastAPI(
+    title="MVGR College AI Chatbot",
+    description="An AI-powered college information assistant using RAG and LangGraph.",
+    version="1.0.0",
+)
+
+app.include_router(chat_router)
 
 
 @app.get("/")
 def greet():
-    logfire.info(f"Server Running Succesfully ✅")
-    return {"message" : "Hello welcome to the ChatBuddy!"}
+    logfire.info("MVGR College AI Chatbot server started")
+    return {
+        "message": "Welcome to the MVGR College AI Chatbot!",
+        "status": "running",
+    }
+
+
+@app.get("/health")
+def health():
+    return {
+        "status": "healthy",
+    }
